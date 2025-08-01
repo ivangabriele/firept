@@ -63,7 +63,7 @@
 		"@swc/jest": "0.2.37",
 		"@types/jest": "29.5.14",
 		"@types/json-to-pretty-yaml": "1.2.1",
-		"@types/koa": "2.15.0",
+		"@types/koa": "3.0.0",
 		"@types/koa-bodyparser": "5.0.2",
 		"@types/koa-static": "4.0.4",
 		"@types/koa__cors": "5.0.0",
