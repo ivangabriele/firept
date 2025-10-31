@@ -56,7 +56,7 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "1.9.4",
-		"@ivangabriele/biome-config": "1.5.0",
+		"@ivangabriele/biome-config": "2.0.0",
 		"@ivangabriele/prettier-config": "5.0.1",
 		"@ivangabriele/tsconfig-node": "2.0.0",
 		"@swc/core": "1.7.42",
