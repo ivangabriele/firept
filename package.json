@@ -71,7 +71,7 @@
 		"@types/node": "22.8.7",
 		"@types/swagger-jsdoc": "6.0.4",
 		"concurrently": "9.0.1",
-		"dotenv": "16.4.5",
+		"dotenv": "17.2.3",
 		"dotenv-vault": "1.26.2",
 		"execa": "9.5.1",
 		"jest": "29.7.0",
